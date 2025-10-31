@@ -27,13 +27,13 @@ Cada função é apresentada através de exercícios contextualizados que simula
 ---
 
 ## 🏗️ Estrutura do Projeto
-
+````
 projeto-php/
 ├── index.php # Arquivo principal com todos os exercícios
 ├── assets/
 │ └── style.css # Estilos customizados
 └── README.md # Este arquivo
-
+````
 markdown
 Copiar código
 
