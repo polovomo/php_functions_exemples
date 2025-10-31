@@ -43,10 +43,11 @@ h1 {
 .resultado strong {
     color: #004a99;
 }
-code {
+.code {
     background-color: #e8e8e8;
     padding: 2px 5px;
     border-radius: 3px;
+    font-family: 'Courier New', monospace;
 }
 ul, ol {
     padding-left: 20px;
